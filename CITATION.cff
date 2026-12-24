@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+title: "Thermal Front Analysis"
+authors:
+  - given-names: "Amelia"
+    family-names: "Sánchez-Pérez"
+message: "Please cite the associated paper once published. Its reference will be added here."
+license: GPL-3.0-only
